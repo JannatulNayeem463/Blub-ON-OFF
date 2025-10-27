@@ -1,0 +1,116 @@
+
+/* common css */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    }
+ul,ol{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+  
+}
+
+ .align{
+    align-items: center;
+ }
+.justify{
+    justify-content: space-between;
+}
+
+.disp{
+    display: flex;
+}
+/* common css */
+/* nav */
+.logo{
+    width: 50px;
+
+}
+.blub{
+    width: 500px;
+    
+}
+
+/* nav */
+/* banner */
+
+#banner{
+    padding: 70px;
+}
+.blub{
+    width: 600px;
+    margin-left: 300px;
+
+}
+.btn{
+    padding:50px;
+     padding-left: 1000px;
+     border: none;
+     display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 20px; 
+    
+}
+.offBtn{
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    color: rgb(238, 228, 228);
+    background-color: rgb(44, 64, 3);
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+.onBtn{
+    width: 200px;
+    height: 50px;
+    text-align: center;
+    color: black;
+    background-color: aquamarine;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.offBtn:hover,
+.onBtn:hover {
+    background-color: silver;
+    border: 1px solid black;
+    color: black;
+     transition: 0.3s ease; 
+}
+
+/* banner */
+
+  
+@media (max-width: 767px) {
+    #banner {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .blub {
+        width: 90%;
+        margin: 0 auto; 
+    }
+
+    .btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px; 
+        padding: 10px;
+        padding-bottom: 30px;
+    }
+
+    .offBtn,
+    .onBtn {
+        width: 80%;
+        height: 45px;
+        font-size: 14px;
+    }
+}
